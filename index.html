@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | Kanban Workspace</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div class="logo">
+                <h1>Task<span>Flow.</span></h1>
+                <p>Collaborative Sprint Workspace</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">TM</div>
+                <span>My Workspace</span>
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <div>
+                <p class="subtitle">YOUR WORKSPACE</p>
+                <h2>Project Dashboard</h2>
+                <p class="description">
+                    Organize your work, track progress and get things done.
+                </p>
+            </div>
+
+            <div class="date">
+                <span>MONDAY, 2026</span>
+                <h3>Task Management</h3>
+            </div>
+
+        </section>
+
+
+        <!-- Add Task Form -->
+        <section class="add-task">
+
+            <h3>+ Add New Task</h3>
+
+            <form>
+
+                <input
+                    type="text"
+                    placeholder="Enter your task title..."
+                    aria-label="Task title"
+                >
+
+                <select aria-label="Select priority">
+                    <option>Low Priority</option>
+                    <option>Medium Priority</option>
+                    <option>High Priority</option>
+                </select>
+
+                <button type="button">+ Add Task</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Kanban Board -->
+        <main class="kanban-board">
+
+
+            <!-- TO DO COLUMN -->
+            <section class="column">
+
+                <div class="column-header">
+                    <div class="column-title">
+                        <span class="dot todo-dot"></span>
+                        <h3>To Do</h3>
+                    </div>
+
+                    <span class="count">2</span>
+                </div>
+
+
+                <article class="task-card">
+
+                    <div class="card-top">
+                        <span class="priority high">HIGH</span>
+                        <span class="task-id">#TF01</span>
+                    </div>
+
+                    <h4>Design Landing Page</h4>
+
+                    <p>Create a modern and responsive landing page UI.</p>
+
+                    <div class="card-footer">
+                        <span>📅 Due: 30 Dec</span>
+                        <span class="assignee">TM</span>
+                    </div>
+
+                </article>
+
+
+                <article class="task-card">
+
+                    <div class="card-top">
+                        <span class="priority medium">MEDIUM</span>
+                        <span class="task-id">#TF02</span>
+                    </div>
+
+                    <h4>Research Competitors</h4>
+
+                    <p>Analyze existing productivity applications.</p>
+
+                    <div class="card-footer">
+                        <span>📅 Due: 02 Jan</span>
+                        <span class="assignee">TM</span>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- IN PROGRESS COLUMN -->
+            <section class="column">
+
+                <div class="column-header">
+                    <div class="column-title">
+                        <span class="dot progress-dot"></span>
+                        <h3>In Progress</h3>
+                    </div>
+
+                    <span class="count">2</span>
+                </div>
+
+
+                <article class="task-card">
+
+                    <div class="card-top">
+                        <span class="priority high">HIGH</span>
+                        <span class="task-id">#TF03</span>
+                    </div>
+
+                    <h4>Develop Authentication</h4>
+
+                    <p>Build login and registration interfaces.</p>
+
+                    <div class="card-footer">
+                        <span>📅 Due: 03 Jan</span>
+                        <span class="assignee">TM</span>
+                    </div>
+
+                </article>
+
+
+                <article class="task-card">
+
+                    <div class="card-top">
+                        <span class="priority low">LOW</span>
+                        <span class="task-id">#TF04</span>
+                    </div>
+
+                    <h4>Prepare Documentation</h4>
+
+                    <p>Document the initial project requirements.</p>
+
+                    <div class="card-footer">
+                        <span>📅 Due: 05 Jan</span>
+                        <span class="assignee">TM</span>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- DONE COLUMN -->
+            <section class="column">
+
+                <div class="column-header">
+                    <div class="column-title">
+                        <span class="dot done-dot"></span>
+                        <h3>Done</h3>
+                    </div>
+
+                    <span class="count">2</span>
+                </div>
+
+
+                <article class="task-card">
+
+                    <div class="card-top">
+                        <span class="priority medium">MEDIUM</span>
+                        <span class="task-id">#TF05</span>
+                    </div>
+
+                    <h4>Project Planning</h4>
+
+                    <p>Define the project objectives and roadmap.</p>
+
+                    <div class="card-footer">
+                        <span>✓ Completed</span>
+                        <span class="assignee">TM</span>
+                    </div>
+
+                </article>
+
+
+                <article class="task-card">
+
+                    <div class="card-top">
+                        <span class="priority low">LOW</span>
+                        <span class="task-id">#TF06</span>
+                    </div>
+
+                    <h4>Create Git Repository</h4>
+
+                    <p>Initialize the project and repository.</p>
+
+                    <div class="card-footer">
+                        <span>✓ Completed</span>
+                        <span class="assignee">TM</span>
+                    </div>
+
+                </article>
+
+            </section>
+
+        </main>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>TaskFlow © 2026 | Built with HTML & CSS</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
