@@ -31,14 +31,6 @@ TaskFlow/
 ├── script.js
 └── README.md
 
-## Live Demo
-
-Add your GitHub Pages URL here.
-
-## Screenshots
-
-Add screenshots of your application here.
-
 ## Future Improvements
 
 - Add tasks using JavaScript
